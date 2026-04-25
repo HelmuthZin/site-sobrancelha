@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+</section>
+
+<section id="tipos">
+<h2>Tipos de Sobrancelhas</h2>
+<div class="grid">
+
+<div class="card">
+<img src="https://i.imgur.com/1.jpg">
+<div class="card-content">
+<h3>Arqueada</h3>
+<p>Levanta o olhar e deixa mais elegante</p>
+</div>
+</div>
+
+<div class="card">
+<img src="https://i.imgur.com/2.jpg">
+<div class="card-content">
+<h3>Reta</h3>
+<p>Visual moderno e jovem</p>
+</div>
+</div>
+
+<div class="card">
+<img src="https://i.imgur.com/3.jpg">
+<div class="card-content">
+<h3>Angular</h3>
+<p>Mais definida e marcante</p>
+</div>
+</div>
+
+<div class="card">
+<img src="https://i.imgur.com/4.jpg">
+<div class="card-content">
+<h3>Natural</h3>
+<p>Respeita o formato original</p>
+</div>
+</div>
+
+</div>
+</section>
+
+<section id="agendar">
+<h2>Agende seu horário</h2>
+<input type="text" id="nome" placeholder="Seu nome">
+<input type="date" id="data">
+<select id="servico">
+<option>Design de Sobrancelha</option>
+<option>Henna</option>
+<option>Micropigmentação</option>
+</select>
+<button onclick="agendar()">Agendar</button>
+<p id="msg" style="text-align:center;margin-top:10px"></p>
+</section>
+
+<section id="contato">
+<h2>Contato</h2>
+<p style="text-align:center">WhatsApp: (48) 99999-9999</p>
+<p style="text-align:center">Instagram: @studio_sobrancelha</p>
+</section>
+
+<footer>
+<p>© 2026 Studio de Sobrancelhas</p>
+</footer>
+
+<script>
+function show(sec){
+ document.querySelectorAll('section').forEach(s=>s.classList.remove('active'));
+ document.getElementById(sec).classList.add('active');
+}
+
+function agendar(){
+ let nome=document.getElementById('nome').value;
+ let data=document.getElementById('data').value;
+ let servico=document.getElementById('servico').value;
+
+ if(nome && data){
+ document.getElementById('msg').innerText=
+ 'Agendamento confirmado para '+nome+' dia '+data+' ('+servico+')';
+ }else{
+ document.getElementById('msg').innerText='Preencha todos os campos';
+ }
+}
+</script>
+
+</body>
+</html
